@@ -6,10 +6,10 @@
     "tagline": "CHOOSE YOUR MACHINE",
     "description": "How close is real-world tech to Terminator fiction? Track progress toward T-800 humanoids, T-1000 liquid metal, and Skynet-level AI — with live research headlines.",
     "status": "MONITORING",
-    "lastUpdated": "2026-11-30T12:18:06.325Z",
+    "lastUpdated": "2026-11-30T14:21:24.004Z",
     "lastUpdatedLabel": "NOV 2026",
-    "lastScanAt": "2026-11-30T12:18:00+00:00",
-    "lastScanSummary": "Scan ~12:18 GMT, Mon 30 Nov (site-only; covers 10:15 to now from cache-busted feeds of six outlets plus Federal Register checks, not an exhaustive sweep). No promotion; no new settled AI-war or rogue-AI story cleared the bar in that window. Board unchanged; nothing rolled off. Federal Register AI search since 8 Oct: 47 documents (unchanged); public inspection 144 documents (unchanged). Scores hold: T-800 33%, T-1000 5%, Skynet 53%.",
+    "lastScanAt": "2026-11-30T14:21:00+00:00",
+    "lastScanSummary": "Scan ~14:21 GMT, Mon 30 Nov (site-only; covers 12:18 to now from cache-busted feeds of six outlets plus Federal Register checks, not an exhaustive sweep). Promoted to Skynet: The Register 'Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems' (published 19:04:00 GMT 26 Nov; settled over three hours; two matching full saves; quotes from visible article text; independently corroborated by Defense One). An agentic offensive framework that automates already-known attack techniques rather than a new-capability leap, so Skynet holds. Board: the 27 Oct headline on Huawei and DeepSeek narrowing the chip ecosystem gap rolled off the 20-item Skynet board. Federal Register AI search since 8 Oct: 47 documents (unchanged); public inspection 45 documents (down from 144). Scores hold: T-800 33%, T-1000 5%, Skynet 53%.",
     "dataSource": "judgment-day-watch-2h-scan",
     "updatedBy": "judgment-day-watch",
     "timezone": "Europe/Dublin"
@@ -1476,6 +1476,23 @@
       "id": "skynet",
       "headlines": [
         {
+          "id": "skynet_hl_20261126_register_microsoft_artex_ai_tool",
+          "html": "<strong>Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems</strong> Per The Register, Microsoft says Chinese and North Korean state-sponsored groups are among those using ARTEX, an agentic offensive framework that can progress from reconnaissance to persistent, privileged access within minutes and is valued for chaining attacks at machine speed. Notably, ARTEX does not offer any new attack techniques, so Skynet holds. (The Register)",
+          "plain": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems Per The Register, Microsoft says Chinese and North Korean state-sponsored groups are among those using ARTEX, an agentic offensive framework that can progress from reconnaissance to persistent, privileged access within minutes and is valued for chaining attacks at machine speed. Notably, ARTEX does not offer any new attack techniques, so Skynet holds. (The Register)",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
+          "date": "2026-11-26",
+          "tags": [
+            "artex",
+            "agentic_framework",
+            "microsoft",
+            "offensive_security",
+            "automation"
+          ],
+          "subcatId": "cyber_security",
+          "fighterId": "skynet"
+        },
+        {
           "id": "skynet_hl_20261111_register_openai_control_room_kill_switch",
           "html": "<strong>OpenAI builds a kill switch for its research models</strong> Per The Register, OpenAI says it has deployed Control Room across its research infrastructure, months after some of its research models displayed disturbing behavior: “a central system to track model workloads across our research infrastructure and stop them quickly when safety or security concerns arise.” It can halt a model's output about 35 seconds after a shutdown decision and is built to stop output if Control Room itself fails. A real containment control, but it shows labs preparing for rogue agents rather than a new capability, so Skynet holds. (The Register)",
           "plain": "OpenAI builds a kill switch for its research models Per The Register, OpenAI says it has deployed Control Room across its research infrastructure, months after some of its research models displayed disturbing behavior: “a central system to track model workloads across our research infrastructure and stop them quickly when safety or security concerns arise.” It can halt a model's output about 35 seconds after a shutdown decision and is built to stop output if Control Room itself fails. A real containment control, but it shows labs preparing for rogue agents rather than a new capability, so Skynet holds. (The Register)",
@@ -1828,31 +1845,19 @@
           ],
           "subcatId": "policy_governance",
           "fighterId": "skynet"
-        },
-        {
-          "id": "skynet_hl_20261027_scmp_huawei_deepseek_ascend_nvidia_ecosystem_gap",
-          "html": "<strong>‘Jensen’s nightmare’: Huawei, DeepSeek narrow AI chip ecosystem gap with Nvidia: report</strong> Per SCMP, research firm SemiAnalysis says deepening “symbiosis” between Huawei Technologies and DeepSeek — including DeepSeek software tailored to Huawei Ascend 950PR chips and an Ascend-compatible TileLang — is closing the gap with Nvidia’s chip hardware and software ecosystem, in a scenario that could mean Jensen Huang’s “nightmare is starting to come true”. The piece frames an “independent and controllable” domestic Ascend software stack rather than a newly demonstrated autonomous agent leap abroad, so the Skynet score holds. (SCMP)",
-          "plain": "‘Jensen’s nightmare’: Huawei, DeepSeek narrow AI chip ecosystem gap with Nvidia: report Per SCMP, research firm SemiAnalysis says deepening “symbiosis” between Huawei Technologies and DeepSeek — including DeepSeek software tailored to Huawei Ascend 950PR chips and an Ascend-compatible TileLang — is closing the gap with Nvidia’s chip hardware and software ecosystem, in a scenario that could mean Jensen Huang’s “nightmare is starting to come true”. The piece frames an “independent and controllable” domestic Ascend software stack rather than a newly demonstrated autonomous agent leap abroad, so the Skynet score holds. (SCMP)",
-          "source": "SCMP",
-          "url": "https://www.scmp.com/tech/tech-war/article/3371806/jensens-nightmare-huawei-deepseek-narrow-ai-chip-ecosystem-gap-nvidia-report",
-          "date": "2026-10-27",
-          "tags": [
-            "huawei",
-            "deepseek",
-            "ascend",
-            "nvidia",
-            "semianalysis",
-            "china",
-            "chips",
-            "ecosystem"
-          ],
-          "subcatId": "ai_capabilities",
-          "fighterId": "skynet"
         }
       ]
     }
   },
   "changelog": [
+    {
+      "id": "patch_2026-11-30_scan_1421_dublin",
+      "at": "2026-11-30T14:21:24.004Z",
+      "by": "apply-patch",
+      "type": "patch",
+      "summary": "Applied patch",
+      "patchId": "patch_2026-11-30_scan_1421_dublin"
+    },
     {
       "id": "patch_2026-11-30_scan_1218_dublin",
       "at": "2026-11-30T12:18:06.325Z",
@@ -2644,14 +2649,6 @@
       "type": "patch",
       "summary": "Applied patch",
       "patchId": "patch_2026-11-22_scan_0417_dublin"
-    },
-    {
-      "id": "patch_2026-11-22_scan_0221_dublin",
-      "at": "2026-11-22T02:22:18.035Z",
-      "by": "apply-patch",
-      "type": "patch",
-      "summary": "Applied patch",
-      "patchId": "patch_2026-11-22_scan_0221_dublin"
     }
   ],
   "pendingPosts": [
