@@ -6,10 +6,10 @@
     "tagline": "CHOOSE YOUR MACHINE",
     "description": "How close is real-world tech to Terminator fiction? Track progress toward T-800 humanoids, T-1000 liquid metal, and Skynet-level AI — with live research headlines.",
     "status": "MONITORING",
-    "lastUpdated": "2026-11-30T14:21:24.004Z",
+    "lastUpdated": "2026-11-30T16:19:33.901Z",
     "lastUpdatedLabel": "NOV 2026",
-    "lastScanAt": "2026-11-30T14:21:00+00:00",
-    "lastScanSummary": "Scan ~14:21 GMT, Mon 30 Nov (site-only; covers 12:18 to now from cache-busted feeds of six outlets plus Federal Register checks, not an exhaustive sweep). Promoted to Skynet: The Register 'Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems' (published 19:04:00 GMT 26 Nov; settled over three hours; two matching full saves; quotes from visible article text; independently corroborated by Defense One). An agentic offensive framework that automates already-known attack techniques rather than a new-capability leap, so Skynet holds. Board: the 27 Oct headline on Huawei and DeepSeek narrowing the chip ecosystem gap rolled off the 20-item Skynet board. Federal Register AI search since 8 Oct: 47 documents (unchanged); public inspection 45 documents (down from 144). Scores hold: T-800 33%, T-1000 5%, Skynet 53%.",
+    "lastScanAt": "2026-11-30T16:19:00+00:00",
+    "lastScanSummary": "Scan ~16:19 GMT, Mon 30 Nov (site-only; covers 14:21 to now from cache-busted feeds of six outlets plus Federal Register checks, not an exhaustive sweep). No promotion; no new settled AI-war or rogue-AI story cleared the bar in that window. Board unchanged; nothing rolled off. Federal Register AI search since 8 Oct: 47 documents (unchanged); public inspection 46 documents (up from 45). Scores hold: T-800 33%, T-1000 5%, Skynet 53%.",
     "dataSource": "judgment-day-watch-2h-scan",
     "updatedBy": "judgment-day-watch",
     "timezone": "Europe/Dublin"
@@ -1851,6 +1851,14 @@
   },
   "changelog": [
     {
+      "id": "patch_2026-11-30_scan_1619_dublin",
+      "at": "2026-11-30T16:19:33.901Z",
+      "by": "apply-patch",
+      "type": "patch",
+      "summary": "Applied patch",
+      "patchId": "patch_2026-11-30_scan_1619_dublin"
+    },
+    {
       "id": "patch_2026-11-30_scan_1421_dublin",
       "at": "2026-11-30T14:21:24.004Z",
       "by": "apply-patch",
@@ -2641,14 +2649,6 @@
       "type": "patch",
       "summary": "Applied patch",
       "patchId": "patch_2026-11-22_scan_0615_dublin"
-    },
-    {
-      "id": "patch_2026-11-22_scan_0417_dublin",
-      "at": "2026-11-22T04:17:23.347Z",
-      "by": "apply-patch",
-      "type": "patch",
-      "summary": "Applied patch",
-      "patchId": "patch_2026-11-22_scan_0417_dublin"
     }
   ],
   "pendingPosts": [
