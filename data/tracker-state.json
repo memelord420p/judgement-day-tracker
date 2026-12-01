@@ -6,10 +6,10 @@
     "tagline": "CHOOSE YOUR MACHINE",
     "description": "How close is real-world tech to Terminator fiction? Track progress toward T-800 humanoids, T-1000 liquid metal, and Skynet-level AI — with live research headlines.",
     "status": "MONITORING",
-    "lastUpdated": "2026-12-01T20:16:53.892Z",
+    "lastUpdated": "2026-12-01T22:15:44.774Z",
     "lastUpdatedLabel": "DEC 2026",
-    "lastScanAt": "2026-12-01T20:16:00+00:00",
-    "lastScanSummary": "Scan ~20:16 GMT, Tue 1 Dec (site-only; covers 18:16 to now from cache-busted feeds of six outlets plus Federal Register checks, not an exhaustive sweep). No promotion; no new settled AI-war or rogue-AI story cleared the bar in that window. Board unchanged; nothing rolled off. Federal Register AI search since 8 Oct: 48 documents (unchanged); public inspection 70 documents (unchanged). Scores hold: T-800 33%, T-1000 5%, Skynet 53%.",
+    "lastScanAt": "2026-12-01T22:15:00+00:00",
+    "lastScanSummary": "Scan ~22:15 GMT, Tue 1 Dec (site-only; covers 20:16 to now from cache-busted feeds of six outlets plus Federal Register checks, not an exhaustive sweep). Promoted to T-800: The War Zone 'Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon' (published 18:29:25 GMT 1 Dec; settled over three hours; two matching full saves; quotes from visible article text; independently corroborated by Defense News). The aircraft flew the mission autonomously and a ground operator authorized the release of a GBU-39/B Small Diameter Bomb at Point Mugu; the company video shows an inert munition, and a human stayed in control of weapons release, so T-800 holds. Board: the 23 Oct headline on an FCC waiver for foreign-made robotic devices rolled off the 20-item T-800 board. Federal Register AI search since 8 Oct: 48 documents (unchanged); public inspection 71 documents. Scores hold: T-800 33%, T-1000 5%, Skynet 53%.",
     "dataSource": "judgment-day-watch-2h-scan",
     "updatedBy": "judgment-day-watch",
     "timezone": "Europe/Dublin"
@@ -372,6 +372,27 @@
       "id": "t800",
       "headlines": [
         {
+          "id": "t800_hl_20261201_twz_mq28_ghost_bat_first_air_to_ground",
+          "html": "<strong>Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon</strong> Per The War Zone, the MQ-28 flew autonomously to a weapons-release position at Point Mugu, California, and a Boeing operator at a ground control station authorized the engagement before the aircraft released a GBU-39/B Small Diameter Bomb and completed an autonomous landing. The company-released video shows an inert munition rather than a live warhead, and a human retained authority over weapons release, so T-800 holds. (The War Zone)",
+          "plain": "Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon Per The War Zone, the MQ-28 flew autonomously to a weapons-release position at Point Mugu, California, and a Boeing operator at a ground control station authorized the engagement before the aircraft released a GBU-39/B Small Diameter Bomb and completed an autonomous landing. The company-released video shows an inert munition rather than a live warhead, and a human retained authority over weapons release, so T-800 holds. (The War Zone)",
+          "source": "The War Zone",
+          "url": "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon",
+          "date": "2026-12-01",
+          "tags": [
+            "mq28",
+            "ghost_bat",
+            "cca",
+            "autonomous",
+            "air_to_ground",
+            "gbu39",
+            "boeing",
+            "raaf",
+            "point_mugu"
+          ],
+          "subcatId": "military_autonomy",
+          "fighterId": "t800"
+        },
+        {
           "id": "t800_hl_20261118_register_california_waymo_freeway_ban",
           "html": "<strong>California tells Waymo to take the next exit after freeway mishaps</strong> Per The Register, California's DMV banned Waymo from offering driverless trips on its freeways after robotaxis entered active construction zones, calling the operations an “imminent hazard to public safety.” The ban followed two incidents, including three driverless cars entering a construction zone on US 101 near Burlingame on November 5; Waymo then paused freeway driving nationwide, while surface-street service continues. A real safety restriction on deployed driverless vehicles, but a temporary operational ban after mishaps that involved no injuries or collisions, so T-800 holds. (The Register)",
           "plain": "California tells Waymo to take the next exit after freeway mishaps Per The Register, California's DMV banned Waymo from offering driverless trips on its freeways after robotaxis entered active construction zones, calling the operations an “imminent hazard to public safety.” The ban followed two incidents, including three driverless cars entering a construction zone on US 101 near Burlingame on November 5; Waymo then paused freeway driving nationwide, while surface-street service continues. A real safety restriction on deployed driverless vehicles, but a temporary operational ban after mishaps that involved no injuries or collisions, so T-800 holds. (The Register)",
@@ -713,23 +734,6 @@
             "india"
           ],
           "subcatId": "robot_training",
-          "fighterId": "t800"
-        },
-        {
-          "id": "t800_hl_20261023_cna_fcc_intel_robotics_waiver",
-          "html": "<strong>FCC grants Intel waiver for foreign-made robotic devices</strong> Per CNA, the US Federal Communications Commission has granted Intel a one-year waiver from its ban on some foreign-made advanced robotics, citing &quot;potential disruptions in the availability of domestic semiconductor manufacturing services for Intel’s customers.&quot; Intel had argued its &quot;Automated Guided Vehicles&quot;, used to move materials in its chip plants, could be classed as robots and that no proven domestic alternatives exist. The FCC barred imports of new Chinese humanoid and quadruped robots in July. (CNA)",
-          "plain": "FCC grants Intel waiver for foreign-made robotic devices Per CNA, the US Federal Communications Commission has granted Intel a one-year waiver from its ban on some foreign-made advanced robotics, citing \"potential disruptions in the availability of domestic semiconductor manufacturing services for Intel’s customers.\" Intel had argued its \"Automated Guided Vehicles\", used to move materials in its chip plants, could be classed as robots and that no proven domestic alternatives exist. The FCC barred imports of new Chinese humanoid and quadruped robots in July. (CNA)",
-          "source": "CNA",
-          "url": "https://www.channelnewsasia.com/business/fcc-grants-intel-waiver-foreign-made-robotic-devices-6484351",
-          "date": "2026-10-23",
-          "tags": [
-            "robotics",
-            "regulation",
-            "fcc",
-            "intel",
-            "supply_chain"
-          ],
-          "subcatId": "robotics_policy",
           "fighterId": "t800"
         }
       ],
@@ -1849,6 +1853,14 @@
   },
   "changelog": [
     {
+      "id": "patch_2026-12-01_scan_2215_dublin",
+      "at": "2026-12-01T22:15:44.774Z",
+      "by": "apply-patch",
+      "type": "patch",
+      "summary": "Applied patch",
+      "patchId": "patch_2026-12-01_scan_2215_dublin"
+    },
+    {
       "id": "patch_2026-12-01_scan_2016_dublin",
       "at": "2026-12-01T20:16:53.892Z",
       "by": "apply-patch",
@@ -2639,14 +2651,6 @@
       "type": "patch",
       "summary": "Applied patch",
       "patchId": "patch_2026-11-23_scan_1418_dublin"
-    },
-    {
-      "id": "patch_2026-11-23_scan_1223_dublin",
-      "at": "2026-11-23T12:23:27.845Z",
-      "by": "apply-patch",
-      "type": "patch",
-      "summary": "Applied patch",
-      "patchId": "patch_2026-11-23_scan_1223_dublin"
     }
   ],
   "pendingPosts": [
