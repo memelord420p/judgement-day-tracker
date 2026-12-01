@@ -6,10 +6,10 @@
     "tagline": "CHOOSE YOUR MACHINE",
     "description": "How close is real-world tech to Terminator fiction? Track progress toward T-800 humanoids, T-1000 liquid metal, and Skynet-level AI — with live research headlines.",
     "status": "MONITORING",
-    "lastUpdated": "2026-11-30T22:07:52.775Z",
-    "lastUpdatedLabel": "NOV 2026",
-    "lastScanAt": "2026-11-30T22:07:00+00:00",
-    "lastScanSummary": "Scan ~22:07 GMT, Mon 30 Nov (site-only; covers 20:08 to now from cache-busted feeds of six outlets plus Federal Register checks, not an exhaustive sweep). No promotion; no new settled AI-war or rogue-AI story cleared the bar in that window. Board unchanged; nothing rolled off. Federal Register AI search since 8 Oct: 47 documents (unchanged); public inspection 50 documents (up from 46). Scores hold: T-800 33%, T-1000 5%, Skynet 53%.",
+    "lastUpdated": "2026-12-01T00:10:07.118Z",
+    "lastUpdatedLabel": "DEC 2026",
+    "lastScanAt": "2026-12-01T00:10:00+00:00",
+    "lastScanSummary": "Scan ~00:10 GMT, Tue 1 Dec (site-only; covers 22:07 to now from cache-busted feeds of six outlets plus Federal Register checks, not an exhaustive sweep). Promoted to Skynet: The Verge 'Now Jensen Huang says Nvidia will get tough on AI export controls' (published 15:03:11 GMT 30 Nov; settled over three hours; two matching full saves; quotes from visible article text; independently corroborated by The Register). A compliance and tracking crackdown rather than a new AI capability, so Skynet holds. Board: the 27 Oct headline on Beijing pushing for UN-led governance of artificial intelligence at a global forum rolled off the 20-item Skynet board. Federal Register AI search since 8 Oct: 47 documents (unchanged); public inspection 50 documents (unchanged). Scores hold: T-800 33%, T-1000 5%, Skynet 53%.",
     "dataSource": "judgment-day-watch-2h-scan",
     "updatedBy": "judgment-day-watch",
     "timezone": "Europe/Dublin"
@@ -1476,6 +1476,23 @@
       "id": "skynet",
       "headlines": [
         {
+          "id": "skynet_hl_20261130_verge_nvidia_ai_export_controls",
+          "html": "<strong>Now Jensen Huang says Nvidia will get tough on AI export controls</strong> Per The Verge, Nvidia's CEO announced plans to enhance the compliance, training, and operations processes meant to stop banned countries from getting access to its most advanced AI chips, creating three new company-wide roles and requiring non-US neocloud customers to use Fleet Intelligence to track where the products they purchase actually end up. A compliance and tracking crackdown rather than a new AI capability, so Skynet holds. (The Verge)",
+          "plain": "Now Jensen Huang says Nvidia will get tough on AI export controls Per The Verge, Nvidia's CEO announced plans to enhance the compliance, training, and operations processes meant to stop banned countries from getting access to its most advanced AI chips, creating three new company-wide roles and requiring non-US neocloud customers to use Fleet Intelligence to track where the products they purchase actually end up. A compliance and tracking crackdown rather than a new AI capability, so Skynet holds. (The Verge)",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+          "date": "2026-11-30",
+          "tags": [
+            "nvidia",
+            "export_controls",
+            "fleet_intelligence",
+            "compliance",
+            "neocloud"
+          ],
+          "subcatId": "policy_governance",
+          "fighterId": "skynet"
+        },
+        {
           "id": "skynet_hl_20261126_register_microsoft_artex_ai_tool",
           "html": "<strong>Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems</strong> Per The Register, Microsoft says Chinese and North Korean state-sponsored groups are among those using ARTEX, an agentic offensive framework that can progress from reconnaissance to persistent, privileged access within minutes and is valued for chaining attacks at machine speed. Notably, ARTEX does not offer any new attack techniques, so Skynet holds. (The Register)",
           "plain": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems Per The Register, Microsoft says Chinese and North Korean state-sponsored groups are among those using ARTEX, an agentic offensive framework that can progress from reconnaissance to persistent, privileged access within minutes and is valued for chaining attacks at machine speed. Notably, ARTEX does not offer any new attack techniques, so Skynet holds. (The Register)",
@@ -1826,30 +1843,19 @@
           ],
           "subcatId": "cyber_security",
           "fighterId": "skynet"
-        },
-        {
-          "id": "skynet_hl_20261027_scmp_beijing_un_led_ai_governance_xiongan_forum",
-          "html": "<strong>Beijing pushes for UN-led governance of artificial intelligence at global forum</strong> Per SCMP, Beijing used a Xiong’an forum consensus document to pitch open-source AI and a stronger Global South voice while calling for the United Nations to lead AI governance — “It is important to take seriously and proactively address the technological and ethical risks posed by AI, preventing its misuse and making sure that it remains under human control” — as Klaus Schwab was cited saying “Without China’s participation, no global governance system can truly take shape”. A China soft-power / rules-setting push rather than a new model or weapon capability leap, so the Skynet score holds. (SCMP)",
-          "plain": "Beijing pushes for UN-led governance of artificial intelligence at global forum Per SCMP, Beijing used a Xiong’an forum consensus document to pitch open-source AI and a stronger Global South voice while calling for the United Nations to lead AI governance — “It is important to take seriously and proactively address the technological and ethical risks posed by AI, preventing its misuse and making sure that it remains under human control” — as Klaus Schwab was cited saying “Without China’s participation, no global governance system can truly take shape”. A China soft-power / rules-setting push rather than a new model or weapon capability leap, so the Skynet score holds. (SCMP)",
-          "source": "SCMP",
-          "url": "https://www.scmp.com/tech/policy/article/3372285/beijing-pushes-un-led-governance-artificial-intelligence-global-forum",
-          "date": "2026-10-27",
-          "tags": [
-            "china",
-            "un",
-            "ai_governance",
-            "open_source",
-            "xiongan",
-            "global_south",
-            "geopolitics"
-          ],
-          "subcatId": "policy_governance",
-          "fighterId": "skynet"
         }
       ]
     }
   },
   "changelog": [
+    {
+      "id": "patch_2026-12-01_scan_0010_dublin",
+      "at": "2026-12-01T00:10:07.118Z",
+      "by": "apply-patch",
+      "type": "patch",
+      "summary": "Applied patch",
+      "patchId": "patch_2026-12-01_scan_0010_dublin"
+    },
     {
       "id": "patch_2026-11-30_scan_2207_dublin",
       "at": "2026-11-30T22:07:52.775Z",
@@ -2641,14 +2647,6 @@
       "type": "patch",
       "summary": "Applied patch",
       "patchId": "patch_2026-11-22_scan_1612_dublin"
-    },
-    {
-      "id": "patch_2026-11-22_scan_1420_dublin",
-      "at": "2026-11-22T14:20:30.459Z",
-      "by": "apply-patch",
-      "type": "patch",
-      "summary": "Applied patch",
-      "patchId": "patch_2026-11-22_scan_1420_dublin"
     }
   ],
   "pendingPosts": [
