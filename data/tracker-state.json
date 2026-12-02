@@ -6,10 +6,10 @@
     "tagline": "CHOOSE YOUR MACHINE",
     "description": "How close is real-world tech to Terminator fiction? Track progress toward T-800 humanoids, T-1000 liquid metal, and Skynet-level AI — with live research headlines.",
     "status": "MONITORING",
-    "lastUpdated": "2026-12-01T22:15:44.774Z",
+    "lastUpdated": "2026-12-02T00:19:33.199Z",
     "lastUpdatedLabel": "DEC 2026",
-    "lastScanAt": "2026-12-01T22:15:00+00:00",
-    "lastScanSummary": "Scan ~22:15 GMT, Tue 1 Dec (site-only; covers 20:16 to now from cache-busted feeds of six outlets plus Federal Register checks, not an exhaustive sweep). Promoted to T-800: The War Zone 'Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon' (published 18:29:25 GMT 1 Dec; settled over three hours; two matching full saves; quotes from visible article text; independently corroborated by Defense News). The aircraft flew the mission autonomously and a ground operator authorized the release of a GBU-39/B Small Diameter Bomb at Point Mugu; the company video shows an inert munition, and a human stayed in control of weapons release, so T-800 holds. Board: the 23 Oct headline on an FCC waiver for foreign-made robotic devices rolled off the 20-item T-800 board. Federal Register AI search since 8 Oct: 48 documents (unchanged); public inspection 71 documents. Scores hold: T-800 33%, T-1000 5%, Skynet 53%.",
+    "lastScanAt": "2026-12-02T00:19:00+00:00",
+    "lastScanSummary": "Scan ~00:19 GMT, Wed 2 Dec (site-only; covers 22:15 to now from cache-busted feeds of six outlets plus Federal Register checks, not an exhaustive sweep). No promotion; no new settled AI-war or rogue-AI story cleared the bar in that window. Board unchanged; nothing rolled off. Federal Register AI search since 8 Oct: 48 documents (unchanged); public inspection 71 documents (unchanged). Scores hold: T-800 33%, T-1000 5%, Skynet 53%.",
     "dataSource": "judgment-day-watch-2h-scan",
     "updatedBy": "judgment-day-watch",
     "timezone": "Europe/Dublin"
@@ -1853,6 +1853,14 @@
   },
   "changelog": [
     {
+      "id": "patch_2026-12-02_scan_0019_dublin",
+      "at": "2026-12-02T00:19:33.199Z",
+      "by": "apply-patch",
+      "type": "patch",
+      "summary": "Applied patch",
+      "patchId": "patch_2026-12-02_scan_0019_dublin"
+    },
+    {
       "id": "patch_2026-12-01_scan_2215_dublin",
       "at": "2026-12-01T22:15:44.774Z",
       "by": "apply-patch",
@@ -2643,14 +2651,6 @@
       "type": "patch",
       "summary": "Applied patch",
       "patchId": "patch_2026-11-23_scan_1616_dublin"
-    },
-    {
-      "id": "patch_2026-11-23_scan_1418_dublin",
-      "at": "2026-11-23T14:18:47.808Z",
-      "by": "apply-patch",
-      "type": "patch",
-      "summary": "Applied patch",
-      "patchId": "patch_2026-11-23_scan_1418_dublin"
     }
   ],
   "pendingPosts": [
