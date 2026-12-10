@@ -6,10 +6,10 @@
     "tagline": "CHOOSE YOUR MACHINE",
     "description": "How close is real-world tech to Terminator fiction? Track progress toward T-800 humanoids, T-1000 liquid metal, and Skynet-level AI — with live research headlines.",
     "status": "MONITORING",
-    "lastUpdated": "2026-12-10T18:11:04.908Z",
+    "lastUpdated": "2026-12-10T20:11:37.550Z",
     "lastUpdatedLabel": "DEC 2026",
-    "lastScanAt": "2026-12-10T18:11:00+00:00",
-    "lastScanSummary": "Scan ~18:11 GMT, Thu 10 Dec (site-only; covers 16:17 to now from cache-busted feeds of six outlets plus Federal Register checks, not an exhaustive sweep). No promotion; no new settled AI-war or rogue-AI story cleared the bar in that window. Board unchanged; nothing rolled off. Federal Register AI search since 8 Oct: 53 documents; public inspection 114 documents. Scores hold: T-800 33%, T-1000 5%, Skynet 53%.",
+    "lastScanAt": "2026-12-10T20:11:00+00:00",
+    "lastScanSummary": "Scan ~20:11 GMT, Thu 10 Dec (site-only; covers 18:11 to now from cache-busted feeds of six outlets plus Federal Register checks, not an exhaustive sweep). No promotion; no new settled AI-war or rogue-AI story cleared the bar in that window. Board unchanged; nothing rolled off. Federal Register AI search since 8 Oct: 53 documents; public inspection 114 documents. Scores hold: T-800 33%, T-1000 5%, Skynet 53%.",
     "dataSource": "judgment-day-watch-2h-scan",
     "updatedBy": "judgment-day-watch",
     "timezone": "Europe/Dublin"
@@ -1853,6 +1853,14 @@
   },
   "changelog": [
     {
+      "id": "patch_2026-12-10_scan_2011_dublin",
+      "at": "2026-12-10T20:11:37.550Z",
+      "by": "apply-patch",
+      "type": "patch",
+      "summary": "Applied patch",
+      "patchId": "patch_2026-12-10_scan_2011_dublin"
+    },
+    {
       "id": "patch_2026-12-10_scan_1811_dublin",
       "at": "2026-12-10T18:11:04.908Z",
       "by": "apply-patch",
@@ -2643,14 +2651,6 @@
       "type": "patch",
       "summary": "Applied patch",
       "patchId": "patch_2026-12-02_scan_1214_dublin"
-    },
-    {
-      "id": "patch_2026-12-02_scan_1018_dublin",
-      "at": "2026-12-02T10:18:18.569Z",
-      "by": "apply-patch",
-      "type": "patch",
-      "summary": "Applied patch",
-      "patchId": "patch_2026-12-02_scan_1018_dublin"
     }
   ],
   "pendingPosts": [
